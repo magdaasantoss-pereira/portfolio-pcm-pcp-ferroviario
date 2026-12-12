@@ -54,7 +54,7 @@ portfolio-pcm-pcp-ferroviario/
 │   └── sequenciamento-capacidade-e-lead-time.md     # Priorização de ordens, carga × capacidade e ciclo
 ├── 02-planejamento-materiais-frota/
 │   ├── estudo-caso-locomotivas-paradas.md           # Destravamento de 3 locomotivas (> 1 ano paradas)
-│   ├── estudo-caso-reparo-pesado-vagoes.md          # Abastecimento para reforma de vagões acidentados
+│   ├── estudo-caso-reparo-externo-e-disponibilidade.md # Reparo externo, materiais e disponibilidade da frota
 │   └── metodologia-52-semanas-e-kpis.md             # Horizonte 52 semanas/M+3, cobertura e KPIs
 └── templates-anonimizados/
     ├── checklist-liberacao-materiais.md             # Critérios para liberação de kits e ordens
