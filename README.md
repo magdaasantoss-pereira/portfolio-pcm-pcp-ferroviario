@@ -52,10 +52,7 @@ portfolio-pcm-pcp-ferroviario/
 │   ├── estudo-caso-reparo-externo-valvulas.md       # Fluxo externo de válvulas (~180/ano, > R$ 200 mil)
 │   ├── gestao-aderencia-producao-90.md              # Alinhamento demanda × capacidade × insumos (> 90%)
 │   └── sequenciamento-capacidade-e-lead-time.md     # Priorização de ordens, carga × capacidade e ciclo
-├── 02-planejamento-materiais-frota/
-│   ├── estudo-caso-locomotivas-paradas.md           # Destravamento de 3 locomotivas (> 1 ano paradas)
-│   ├── estudo-caso-reparo-externo-e-disponibilidade.md # Reparo externo, materiais e disponibilidade da frota
-│   └── metodologia-52-semanas-e-kpis.md             # Horizonte 52 semanas/M+3, cobertura e KPIs
-└── templates-anonimizados/
-    ├── checklist-liberacao-materiais.md             # Critérios para liberação de kits e ordens
-    └── modelo-acompanhamento-cobertura-pcp.md       # Estrutura ilustrativa de controle de cobertura e carga
+── 02-planejamento-materiais-frota/
+   ├── estudo-caso-locomotivas-paradas.md           # Destravamento de 3 locomotivas (> 1 ano paradas)
+   ├── estudo-caso-reparo-externo-e-disponibilidade.md # Reparo externo, materiais e disponibilidade da frota
+   └── metodologia-52-semanas-e-kpis.md             # Horizonte 52 semanas/M+3, cobertura e KPIs
